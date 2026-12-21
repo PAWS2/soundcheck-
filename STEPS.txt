@@ -1,0 +1,88 @@
+SOUND CHECK SALES PAGE: PUT IT ON THE INTERNET WITH GITHUB (NEW REPO)
+Sound Check version 1.0 (build 1). Built by Darren Morgan.
+Copyright (c) 2026 Darren Morgan, PP Records UK. All rights reserved.
+
+What you get: a web page that sells Sound Check (price 4.99 euros), with pictures, the
+free demo link and a Buy button. It republishes by itself every time you change a file.
+
+------------------------------------------------------------------
+STEP 1. MAKE THE NEW REPO
+------------------------------------------------------------------
+1. On github.com press the + at the top right, then New repository.
+2. Name it:  soundcheck-sales-page
+3. Choose PUBLIC (GitHub Pages needs a public repo on a free account. The page has
+   nothing private in it: only text and pictures).
+4. Press Create repository.
+
+------------------------------------------------------------------
+STEP 2. UPLOAD THE FILES
+------------------------------------------------------------------
+1. Unzip SoundCheck-Sales-Page-Repo.zip on your computer. Open the folder inside it.
+2. On the new repo page press "uploading an existing file".
+3. Drag in ALL of these from the folder (select everything inside it):
+     index.html
+     BUY-LINK.txt
+     COPYRIGHT.txt
+     README.md
+     the folder  images
+     the folder  tools
+   Wait for every picture to finish uploading, then press Commit changes.
+   (The hidden .nojekyll and .github items may not upload by drag and drop. That is fine:
+   step 3 makes the workflow by hand.)
+
+------------------------------------------------------------------
+STEP 3. MAKE THE WORKFLOW FILE BY HAND
+------------------------------------------------------------------
+GitHub's upload skips folders that start with a dot, so do this one by typing:
+1. In the repo press Add file, then Create new file.
+2. In the name box type exactly:   .github/workflows/pages.yml
+   (typing the slashes makes the folders).
+3. Open the file  pages-sales-page.yml  (it is next to this STEPS file), select all, copy,
+   and paste it into the big box.
+4. Press Commit changes.
+
+------------------------------------------------------------------
+STEP 4. SWITCH ON GITHUB PAGES
+------------------------------------------------------------------
+1. In the repo press Settings, then Pages (left side).
+2. Under Build and deployment, set Source to  GitHub Actions.
+3. Press the Actions tab. The workflow "Publish Sound Check sales page" runs by itself
+   (if not: click it, then Run workflow). Wait for the green tick (about 1 minute).
+4. Your page is at:   https://PAWS2.github.io/soundcheck-sales-page/
+   (the exact address also shows in Settings > Pages and on the green deploy step).
+
+------------------------------------------------------------------
+STEP 5. PUT YOUR GUMROAD LINK ON THE BUY BUTTON
+------------------------------------------------------------------
+Until you do this, the Buy button opens an email to info@pprecords.co.uk.
+1. In the repo open  BUY-LINK.txt  and press the pencil (Edit).
+2. Replace the empty line at the bottom with your Gumroad link, for example
+       https://yourname.gumroad.com/l/soundcheck
+   It must start with https:// and have no spaces. Keep the # lines as they are.
+3. Press Commit changes. The page updates in about a minute and the button now says
+   "Buy Sound Check". If the link is not valid the workflow stops with a red cross and a
+   clear message, and the old page stays up. It never publishes a broken link.
+
+------------------------------------------------------------------
+OPTIONAL: YOUR OWN WEB ADDRESS (for example buy.pprecords.co.uk)
+------------------------------------------------------------------
+Do it the same way as soundcheck.pprecords.co.uk:
+1. At Heart Internet add a CNAME record: Subdomain = buy  and Address = paws2.github.io.
+   (with the dot at the end).
+2. On GitHub: in this repo press Add file > Create new file, name it  CNAME  (capital letters),
+   and type just   buy.pprecords.co.uk   inside. Commit.
+3. Settings > Pages > Custom domain: type  buy.pprecords.co.uk , Save, then tick
+   Enforce HTTPS when GitHub allows it (it can take up to an hour).
+Tell me the address you want and I will write the exact lines for you.
+
+------------------------------------------------------------------
+CHANGING THE PAGE LATER
+------------------------------------------------------------------
+- Price, words and layout are in index.html. Send me the change and I will give you the
+  new file, or edit it on GitHub with the pencil.
+- The page links to the free demo at https://soundcheck.pprecords.co.uk/demo/ . That is the
+  other repo and keeps working as before.
+- Have a solicitor read the refund and licence wording before you take money. The page
+  says: full refund within 14 days.
+
+Not affiliated with, or endorsed by, Behringer, Midas or Music Tribe. Behringer, Midas and X Air are trademarks of their owners.

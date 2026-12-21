@@ -1,0 +1,9 @@
+# SOUND CHECK SALES PAGE: THE BUY LINK
+#
+# Put your Gumroad link on the line below (replace the example), then save.
+# Lines starting with # are ignored. It must start with https://
+# Example:  https://yourname.gumroad.com/l/soundcheck
+#
+# While the line below is empty, the Buy button opens an email to info@pprecords.co.uk.
+# Every time you save this file on GitHub, the page republishes by itself in about a minute.
+
